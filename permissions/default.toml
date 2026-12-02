@@ -1,0 +1,29 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = """
+Allows Play Games sign-in, score and achievement reporting and opening the Play Games screens.
+
+#### This default permission set includes the following:
+
+- `allow-authenticate`
+- `allow-is-authenticated`
+- `allow-submit-score`
+- `allow-unlock-achievement`
+- `allow-report-achievement`
+- `allow-increment-achievement`
+- `allow-show-leaderboards`
+- `allow-show-achievements`
+- `allow-show-dashboard`
+"""
+permissions = [
+  "allow-authenticate",
+  "allow-is-authenticated",
+  "allow-submit-score",
+  "allow-unlock-achievement",
+  "allow-report-achievement",
+  "allow-increment-achievement",
+  "allow-show-leaderboards",
+  "allow-show-achievements",
+  "allow-show-dashboard",
+]

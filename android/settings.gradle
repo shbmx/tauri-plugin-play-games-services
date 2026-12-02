@@ -1,0 +1,34 @@
+// Used only when this module is built on its own (CI). Inside a Tauri app the app's Gradle
+// build includes the module and supplies the Android Gradle and Kotlin plugins.
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    resolutionStrategy {
+        eachPlugin {
+            switch (requested.id.id) {
+                case "com.android.library":
+                    useVersion("8.13.0")
+                    break
+                case "org.jetbrains.kotlin.android":
+                    useVersion("2.2.10")
+                    break
+            }
+        }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "tauri-plugin-play-games"
+
+include ':tauri-android'
+project(':tauri-android').projectDir = new File('./.tauri/tauri-api')

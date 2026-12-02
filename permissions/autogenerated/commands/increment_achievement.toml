@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-increment-achievement"
+description = "Enables the increment_achievement command without any pre-configured scope."
+commands.allow = ["increment_achievement"]
+
+[[permission]]
+identifier = "deny-increment-achievement"
+description = "Denies the increment_achievement command without any pre-configured scope."
+commands.deny = ["increment_achievement"]

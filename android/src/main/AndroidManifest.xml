@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <!--
+          The Play Games SDK initializes itself at launch through this provider. The plugin
+          initializes it instead (PlayGamesPlugin.load), and only once the app has a real
+          Play Games project ID, so an app without one never touches Play Games.
+        -->
+        <provider
+            android:name="com.google.android.gms.games.provider.PlayGamesInitProvider"
+            android:authorities="${applicationId}.playgamesinitprovider"
+            tools:node="remove" />
+    </application>
+</manifest>

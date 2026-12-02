@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-show-achievements"
+description = "Enables the show_achievements command without any pre-configured scope."
+commands.allow = ["show_achievements"]
+
+[[permission]]
+identifier = "deny-show-achievements"
+description = "Denies the show_achievements command without any pre-configured scope."
+commands.deny = ["show_achievements"]

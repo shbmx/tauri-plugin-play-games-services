@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Play Games example</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 16px; }
+      button { display: block; width: 100%; margin: 8px 0; padding: 12px; font-size: 16px; }
+      pre { white-space: pre-wrap; background: #f2f2f2; padding: 8px; }
+    </style>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <h1>Play Games</h1>
+    <label>Leaderboard ID <input id="leaderboard" placeholder="CgkI..." /></label>
+    <label>Achievement ID <input id="achievement" placeholder="CgkI..." /></label>
+    <button data-action="quiet">Quiet sign-in</button>
+    <button data-action="signIn">Sign in</button>
+    <button data-action="score">Submit score 100</button>
+    <button data-action="unlock">Unlock achievement</button>
+    <button data-action="leaderboards">Show leaderboards</button>
+    <button data-action="achievements">Show achievements</button>
+    <pre id="log"></pre>
+  </body>
+</html>

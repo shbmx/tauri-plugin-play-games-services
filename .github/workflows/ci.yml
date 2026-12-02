@@ -1,0 +1,85 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    name: Rust (fmt, clippy, test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - name: Package contents
+        run: cargo package --list --allow-dirty
+
+  rust-android:
+    name: Rust (clippy, Android target)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy --target aarch64-linux-android -- -D warnings
+
+  guest-js:
+    name: JavaScript bindings
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: guest-js
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: guest-js/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm build
+
+  android:
+    name: Android module (Gradle)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - uses: dtolnay/rust-toolchain@stable
+      # The module builds against Tauri's Android library, which the crate's build script copies
+      # to android/.tauri/tauri-api; copy it from the registry instead of building for Android.
+      - name: Fetch the Tauri Android library
+        run: |
+          cargo fetch
+          version=$(cargo metadata --format-version 1 | jq -r '.packages[] | select(.name == "tauri") | .version')
+          src=$(find ~/.cargo/registry/src -maxdepth 2 -type d -name "tauri-$version" | head -1)
+          mkdir -p android/.tauri
+          cp -R "$src/mobile/android" android/.tauri/tauri-api
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+      - name: Build
+        working-directory: android
+        run: gradle assembleRelease
