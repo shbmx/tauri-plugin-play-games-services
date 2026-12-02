@@ -13,7 +13,7 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2.13", features = [] }
-tauri-plugin-play-games = { path = "../../../" }
+tauri-plugin-play-games-services = { path = "../../../" }
 
 # Not part of any parent workspace.
 [workspace]

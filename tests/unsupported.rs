@@ -5,11 +5,11 @@
 
 use serde_json::json;
 use tauri::test::{MockRuntime, mock_builder, mock_context, noop_assets};
-use tauri_plugin_play_games::{Error, PlayGamesExt, UNSUPPORTED};
+use tauri_plugin_play_games_services::{Error, PlayGamesExt, UNSUPPORTED};
 
 fn app() -> tauri::App<MockRuntime> {
   mock_builder()
-    .plugin(tauri_plugin_play_games::init())
+    .plugin(tauri_plugin_play_games_services::init())
     .build(mock_context(noop_assets()))
     .expect("failed to build app")
 }

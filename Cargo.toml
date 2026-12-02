@@ -1,5 +1,5 @@
 [package]
-name = "tauri-plugin-play-games"
+name = "tauri-plugin-play-games-services"
 version = "0.1.0"
 authors = ["Shubham"]
 description = "Google Play Games Services (v2) for Tauri apps: sign-in, leaderboards, achievements and the Play Games screens on Android."
@@ -7,12 +7,12 @@ edition = "2024"
 rust-version = "1.92"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
-repository = "https://github.com/shbmx/tauri-plugin-play-games"
-homepage = "https://github.com/shbmx/tauri-plugin-play-games"
-documentation = "https://docs.rs/tauri-plugin-play-games"
+repository = "https://github.com/shbmx/tauri-plugin-play-games-services"
+homepage = "https://github.com/shbmx/tauri-plugin-play-games-services"
+documentation = "https://docs.rs/tauri-plugin-play-games-services"
 keywords = ["tauri", "tauri-plugin", "play-games", "android", "leaderboard"]
 categories = ["api-bindings", "game-development"]
-links = "tauri-plugin-play-games"
+links = "tauri-plugin-play-games-services"
 exclude = [
   "/.github",
   "/.tauri",

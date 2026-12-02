@@ -104,7 +104,7 @@ export class PlayGamesError extends Error {
 
 async function call<T>(command: string, args?: Record<string, unknown>): Promise<T> {
   try {
-    return await invoke<T>(`plugin:play-games|${command}`, args)
+    return await invoke<T>(`plugin:play-games-services|${command}`, args)
   } catch (error) {
     throw PlayGamesError.from(error)
   }
@@ -130,7 +130,7 @@ function requireId(name: string, id: string): void {
  *
  * @example
  * ```ts
- * import { authenticate } from 'tauri-plugin-play-games-api'
+ * import { authenticate } from 'tauri-plugin-play-games-services-api'
  * const { authenticated } = await authenticate()
  * ```
  */

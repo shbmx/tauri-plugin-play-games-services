@@ -1,6 +1,6 @@
 # Play Games example
 
-A minimal Vite + TypeScript app that calls every function of `tauri-plugin-play-games-api`.
+A minimal Vite + TypeScript app that calls every function of `tauri-plugin-play-games-services-api`.
 
 ```sh
 cd guest-js && pnpm install && pnpm build && cd ../examples/tauri-app

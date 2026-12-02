@@ -9,12 +9,12 @@
 //!
 //! ```rust,ignore
 //! tauri::Builder::default()
-//!   .plugin(tauri_plugin_play_games::init())
+//!   .plugin(tauri_plugin_play_games_services::init())
 //!   .run(tauri::generate_context!())
 //!   .expect("error while running tauri application");
 //! ```
 //!
-//! Then allow the commands in a capability (`"play-games:default"`) and put the Play Games
+//! Then allow the commands in a capability (`"play-games-services:default"`) and put the Play Games
 //! project ID in the Android app's manifest. Until it is there (or while it is the `0000000000`
 //! placeholder) the plugin never touches the Play Games SDK: sign-in resolves
 //! `{ authenticated: false, configured: false }` and the other commands fail with
@@ -23,7 +23,7 @@
 //! # From Rust
 //!
 //! ```rust,ignore
-//! use tauri_plugin_play_games::PlayGamesExt;
+//! use tauri_plugin_play_games_services::PlayGamesExt;
 //!
 //! async fn on_game_over<R: tauri::Runtime>(app: tauri::AppHandle<R>, score: i64) {
 //!   let play_games = app.play_games();
@@ -70,7 +70,7 @@ impl<R: Runtime, T: Manager<R>> PlayGamesExt<R> for T {
 
 /// Initializes the plugin. Register it with [`tauri::Builder::plugin`].
 pub fn init<R: Runtime>() -> TauriPlugin<R> {
-  let builder = Builder::new("play-games");
+  let builder = Builder::new("play-games-services");
   // On Android the commands have no Rust handler: Tauri forwards them to the Kotlin plugin.
   #[cfg(not(target_os = "android"))]
   let builder = builder.invoke_handler(tauri::generate_handler![

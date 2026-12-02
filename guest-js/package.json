@@ -1,17 +1,17 @@
 {
-  "name": "tauri-plugin-play-games-api",
+  "name": "tauri-plugin-play-games-services-api",
   "version": "0.1.0",
   "author": "Shubham",
-  "description": "JavaScript bindings for tauri-plugin-play-games: Google Play Games Services sign-in, leaderboards and achievements on Android.",
+  "description": "JavaScript bindings for tauri-plugin-play-games-services: Google Play Games Services sign-in, leaderboards and achievements on Android.",
   "license": "MIT OR Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shbmx/tauri-plugin-play-games.git",
+    "url": "git+https://github.com/shbmx/tauri-plugin-play-games-services.git",
     "directory": "guest-js"
   },
-  "homepage": "https://github.com/shbmx/tauri-plugin-play-games#readme",
+  "homepage": "https://github.com/shbmx/tauri-plugin-play-games-services#readme",
   "bugs": {
-    "url": "https://github.com/shbmx/tauri-plugin-play-games/issues"
+    "url": "https://github.com/shbmx/tauri-plugin-play-games-services/issues"
   },
   "keywords": [
     "tauri",

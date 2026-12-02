@@ -1,6 +1,6 @@
 //! Rust command handlers, registered on every platform but Android so that calls reject with a
 //! clear `UNSUPPORTED` error. On Android no handler is registered and Tauri forwards
-//! `plugin:play-games|<command>` straight to the Kotlin plugin.
+//! `plugin:play-games-services|<command>` straight to the Kotlin plugin.
 
 use tauri::{AppHandle, Runtime, command};
 

@@ -5,7 +5,7 @@ import {
   submitScore,
   unlockAchievement,
   PlayGamesError
-} from 'tauri-plugin-play-games-api'
+} from 'tauri-plugin-play-games-services-api'
 
 const log = document.querySelector<HTMLPreElement>('#log')!
 const value = (id: string) => document.querySelector<HTMLInputElement>(`#${id}`)!.value.trim()

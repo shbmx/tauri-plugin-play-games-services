@@ -16,8 +16,8 @@ All notable changes to this project are documented here. The format follows
   manifest entry. While it is missing or the `0000000000` placeholder, the SDK is never
   initialized: sign-in reports `configured: false` and other calls reject with `NOT_CONFIGURED`.
 - Typed Rust API through `PlayGamesExt::play_games()`.
-- JavaScript/TypeScript bindings: `tauri-plugin-play-games-api`, with `PlayGamesError` codes.
+- JavaScript/TypeScript bindings: `tauri-plugin-play-games-services-api`, with `PlayGamesError` codes.
 - Default permission set and per-command permissions.
 - Every other platform rejects each command with the `UNSUPPORTED` error code.
 
-[0.1.0]: https://github.com/shbmx/tauri-plugin-play-games/releases/tag/v0.1.0
+[0.1.0]: https://github.com/shbmx/tauri-plugin-play-games-services/releases/tag/v0.1.0

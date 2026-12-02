@@ -3,5 +3,5 @@
   "identifier": "default",
   "description": "Core APIs and every Play Games command",
   "windows": ["main"],
-  "permissions": ["core:default", "play-games:default"]
+  "permissions": ["core:default", "play-games-services:default"]
 }

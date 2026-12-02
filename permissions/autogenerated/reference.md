@@ -38,7 +38,7 @@ Allows Play Games sign-in, score and achievement reporting and opening the Play 
 <tr>
 <td>
 
-`play-games:allow-authenticate`
+`play-games-services:allow-authenticate`
 
 </td>
 <td>
@@ -51,7 +51,7 @@ Enables the authenticate command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-authenticate`
+`play-games-services:deny-authenticate`
 
 </td>
 <td>
@@ -64,7 +64,7 @@ Denies the authenticate command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-increment-achievement`
+`play-games-services:allow-increment-achievement`
 
 </td>
 <td>
@@ -77,7 +77,7 @@ Enables the increment_achievement command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-increment-achievement`
+`play-games-services:deny-increment-achievement`
 
 </td>
 <td>
@@ -90,7 +90,7 @@ Denies the increment_achievement command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-is-authenticated`
+`play-games-services:allow-is-authenticated`
 
 </td>
 <td>
@@ -103,7 +103,7 @@ Enables the is_authenticated command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-is-authenticated`
+`play-games-services:deny-is-authenticated`
 
 </td>
 <td>
@@ -116,7 +116,7 @@ Denies the is_authenticated command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-report-achievement`
+`play-games-services:allow-report-achievement`
 
 </td>
 <td>
@@ -129,7 +129,7 @@ Enables the report_achievement command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-report-achievement`
+`play-games-services:deny-report-achievement`
 
 </td>
 <td>
@@ -142,7 +142,7 @@ Denies the report_achievement command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-show-achievements`
+`play-games-services:allow-show-achievements`
 
 </td>
 <td>
@@ -155,7 +155,7 @@ Enables the show_achievements command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-show-achievements`
+`play-games-services:deny-show-achievements`
 
 </td>
 <td>
@@ -168,7 +168,7 @@ Denies the show_achievements command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-show-dashboard`
+`play-games-services:allow-show-dashboard`
 
 </td>
 <td>
@@ -181,7 +181,7 @@ Enables the show_dashboard command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-show-dashboard`
+`play-games-services:deny-show-dashboard`
 
 </td>
 <td>
@@ -194,7 +194,7 @@ Denies the show_dashboard command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-show-leaderboards`
+`play-games-services:allow-show-leaderboards`
 
 </td>
 <td>
@@ -207,7 +207,7 @@ Enables the show_leaderboards command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-show-leaderboards`
+`play-games-services:deny-show-leaderboards`
 
 </td>
 <td>
@@ -220,7 +220,7 @@ Denies the show_leaderboards command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-submit-score`
+`play-games-services:allow-submit-score`
 
 </td>
 <td>
@@ -233,7 +233,7 @@ Enables the submit_score command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-submit-score`
+`play-games-services:deny-submit-score`
 
 </td>
 <td>
@@ -246,7 +246,7 @@ Denies the submit_score command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:allow-unlock-achievement`
+`play-games-services:allow-unlock-achievement`
 
 </td>
 <td>
@@ -259,7 +259,7 @@ Enables the unlock_achievement command without any pre-configured scope.
 <tr>
 <td>
 
-`play-games:deny-unlock-achievement`
+`play-games-services:deny-unlock-achievement`
 
 </td>
 <td>

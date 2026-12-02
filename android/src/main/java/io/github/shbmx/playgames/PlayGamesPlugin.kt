@@ -1,5 +1,5 @@
 // Google Play Games Services (v2) for Tauri: sign-in, leaderboard scores, achievements and the
-// Play Games screens. The web side calls these through `plugin:play-games|<command>`.
+// Play Games screens. The web side calls these through `plugin:play-games-services|<command>`.
 //
 // The Play Games project ID comes from the app's manifest:
 //   <meta-data android:name="com.google.android.gms.games.APP_ID"

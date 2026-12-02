@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@tauri-apps/api": "^2.0.0",
-    "tauri-plugin-play-games-api": "link:../../guest-js"
+    "tauri-plugin-play-games-services-api": "link:../../guest-js"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.0.0",
